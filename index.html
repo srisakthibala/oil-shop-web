@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guru Naturals | Premium Naturals Oils</title>
+    <meta name="description" content="Discover the purest, traditional Natural edible oils. Experience health, heritage, and rich taste in every drop.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-droplet logo-icon"></i>
+                Guru Naturals
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-outline" onclick="openWhatsApp('Hi, I have a query about your oils.')">
+                    <i class="fa-brands fa-whatsapp"></i> Chat Now
+                </button>
+                <div class="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="assets/images/hero_bg.png" alt="Golden oil pouring">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <span class="badge">100% Pure & Traditional</span>
+            <h1 class="hero-title">The Essence of <span>Pure Wellness</span></h1>
+            <p class="hero-subtitle">Wood-pressed, unrefined, and packed with nutrients. Elevate your culinary experience with our authentic oils.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Shop Collection</a>
+                <a href="#about" class="btn btn-secondary">Discover More</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h4>100%</h4>
+                    <p>Natural Origin</p>
+                </div>
+                <div class="stat-item">
+                    <h4>0%</h4>
+                    <p>Chemicals</p>
+                </div>
+                <div class="stat-item">
+                    <h4>Wood</h4>
+                    <p>Cold-Pressed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2 class="section-title">Rooted in <span>Tradition</span></h2>
+                <p>For generations, the secret to robust health and rich flavor lay in how our oils were extracted. At Aura Naturals, we revive the ancient culinary heritage of wood-pressed (Mara Chekku) oil extraction.</p>
+                <p>Our process ensures no heat is generated during extraction, retaining all essential nutrients, antioxidants, and the natural aroma of the seeds.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check-circle"></i> Extracted at room temperature</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Unrefined & Unbleached</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Rich in natural vitamins</li>
+                </ul>
+            </div>
+            <div class="about-image-wrapper">
+                <div class="about-glass-card">
+                    <i class="fa-solid fa-leaf"></i>
+                    <h3>Farm to Kitchen</h3>
+                    <p>Sourced directly from organic farms to ensure the highest quality seeds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Premium <span>Collection</span></h2>
+                <p>Discover our range of nutrient-rich, wood-pressed oils crafted for premium health.</p>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="assets/images/coconut_oil.png" alt="Coconut Oil">
+                        <div class="product-badge">Best Seller</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pure Coconut Oil</h3>
+                        <p class="desc">Cold-pressed from fresh coconuts. Ideal for daily use & keto diets.</p>
+                        <ul class="product-features">
+                            <li>Boosts Metabolism</li>
+                            <li>Skin & Hair Care</li>
+                        </ul>
+                        <div class="product-action">
+                            <span class="price">RS.350 <small>/ 1L</small></span>
+                            <button class="btn btn-wa-buy" onclick="openWhatsApp('Hello! I would like to order 1 Liter of Coconut Oil. Is it available?')">
+                                <i class="fa-brands fa-whatsapp"></i> Buy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="assets/images/cooking_oil.png" alt="Premium Cooking Oil">
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Cooking Oil</h3>
+                        <p class="desc">A dynamic, nutritious cold-pressed mix for all your daily culinary needs.</p>
+                        <ul class="product-features">
+                            <li>Cholesterol Free</li>
+                            <li>High Smoke Point</li>
+                        </ul>
+                        <div class="product-action">
+                            <span class="price">RS.320 <small>/ 1L</small></span>
+                            <button class="btn btn-wa-buy" onclick="openWhatsApp('Hello! I would like to order 1 Liter of Premium Cooking Oil. Is it available?')">
+                                <i class="fa-brands fa-whatsapp"></i> Buy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="assets/images/deepam_oil.png" alt="Pure Deepam Oil">
+                        <div class="product-badge" style="background:#e74c3c;">Spiritual</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pure Deepam Lamp Oil</h3>
+                        <p class="desc">A sacred blend for rituals and ceremonies providing a radiant, long-lasting flame.</p>
+                        <ul class="product-features">
+                            <li>Reduces Soot</li>
+                            <li>Calming Aroma</li>
+                        </ul>
+                        <div class="product-action">
+                            <span class="price">RS.150 <small>/ 1L</small></span>
+                            <button class="btn btn-wa-buy" onclick="openWhatsApp('Hello! I would like to order 1 Liter of Pure Deepam Lamp Oil. Is it available?')">
+                                <i class="fa-brands fa-whatsapp"></i> Buy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-droplet logo-icon"></i>
+                    Guru Naturals
+                </a>
+                <p>Bringing pure, traditional wood-pressed oils to your modern kitchen.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#products">Products</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> Sevakollai Arch opp,madukkur.</li>
+                    <li><i class="fa-solid fa-envelope"></i> srisakthibala777@gmail.com</li>
+                    <li>
+                        <button class="btn-text" onclick="openWhatsApp('Hi, I need help with an order.')">
+                            <i class="fa-brands fa-whatsapp"></i> +91 6374987800
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Guru Naturals Oil Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="floating-wa" onclick="openWhatsApp('Hello, I am interested in your wood-pressed oils. Could you share more details?'); return false;">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="tooltip">Chat with us!</span>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
